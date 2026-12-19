@@ -1,15 +1,37 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Android / Gradle
 *.iml
-.gradle
+.gradle/
 /local.properties
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# IntelliJ IDEA (configuración local)
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+.idea/
+*.iws
+*.ipr
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Variables de entorno
+.env
+.env.*
